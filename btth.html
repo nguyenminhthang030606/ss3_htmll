@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTTH</title>
+</head>
+
+<body>
+    <h1>Thêm mới nhân viên</h1>
+    <form action="http://example.com" method="post" enctype="">
+        <table>
+            <tr>
+                <td><label for="fullName">Họ và Tên</label></td>
+                <td><input type="text" name="fullName" id="fullName" required autofocus></td>
+            </tr>
+            <tr>
+                <td><label for="dob">Ngày sinh đầy đủ:</label></td>
+                <td><input type="date" name="dob" id="dob" required></td>
+            </tr>
+            <tr>
+                <td><label for="month">Tháng và năm :</label></td>
+                <td><input type="month" name="month" id="month" required></td>
+            </tr>
+            <tr>
+                <td><label for="time">Thời gian: </label></td>
+                <td><input type="time" name="time" id="time" required></td>
+            </tr>
+            <tr>
+                <td>Giới tính: </td>
+                <td>
+                    <input type="radio" name="sex" id="male" value="male">
+                    <label for="male">Nam</label>
+                    <input type="radio" name="sex" id="female" value="female">
+                    <label for="female">Nữ</label>
+                    <input type="radio" name="sex" id="other" value="other">
+                    <label for="other">Khác</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="email">Email</label></td>
+                <td><input type="email" name="email" id="email"></td>
+            </tr>
+            <tr>
+                <td><label for="password">Mật Khẩu</label></td>
+                <td><input type="password" minlength="8" name="password" id="password"></td>
+            </tr>
+            <tr>
+                <td><label for="introduce">Giới thiệu bản thân :</label></td>
+                <td><textarea name="notes" id="introduce"></textarea></td>
+            </tr>
+            <tr>
+                <td><label for="address">Thành Phố: </label></td>
+                <td>
+                    <select name="city" id="city" multiple>
+                        <option value="">--Chọn Thành Phố--</option>
+                        <option value="hn">Hà Nội</option>
+                        <option value="hcm">Thành Phố HCM</option>
+                        <option value="vp">Vĩnh Phúc</option>
+                        <option value="pt">Phú Thọ</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="img">Hình Ảnh: </label></td>
+                <td><input type="file" name="img" id="img"></td>
+            </tr>
+            <tr>
+                <td>Sở thích: </td>
+                <td>
+                    <input type="checkbox" name="interest" id="code" value="code">
+                    <label for="code">Code</label>
+                    <input type="checkbox" name="interest" id="game" value="game">
+                    <label for="game">Chơi game</label>
+                    <input type="checkbox" name="interest" id="swim" value="swim">
+                    <label for="swim">Bơi lội</label>
+                    <input type="checkbox" name="interest" id="playFootball" value="playFootball">
+                    <label for="playFootball">Đá bóng</label>
+                </td>
+            </tr>
+            <tr>
+                <td>Tiến bộ hoàn thành công việc: </td>
+                <td><input type="range" name="progress" min="0" max="100"></td>
+            </tr>
+            <tr>
+                <td><label for="experience">Năm kinh nghiệm: </label></td>
+                <td><input type="number" name="experience" id="experience" min="1" max="10"></td>
+            </tr>
+            <tr>
+                <td><label for="search">Tìm Kiếm</label></td>
+                <td><input type="search" name="search" id="search"></td>
+            </tr>
+            <tr>
+                <td><label for="coler">Màu sắc yêu thích</label></td>
+                <td><input type="color" name="coler" id="coler"></td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <button type="button">Hủy</button>
+                    <button type="reset">Làm Mới</button>
+                    <button type="submit">Gửi</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+
+</html>
